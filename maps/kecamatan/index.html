@@ -12,11 +12,10 @@
         <link rel="stylesheet" href="css/fontawesome-all.min.css">
         <link rel="stylesheet" href="css/leaflet.photon.css">
         <style>
-        html, body { margin: 0; width: 100%; height: 100%; }
-        #map { width: 100%; height: 100%; }
-        .leaflet-container { font-size: 12px; line-height: 1.5; }
-        .leaflet-popup-content { font-size: 12px; line-height: 1.5; margin: 10px 14px; max-width: 300px !important; }
-        .leaflet-popup-content table { font-size: 12px; }
+        #map {
+            width: 1059px;
+            height: 483px;
+        }
         </style>
         <title></title>
     </head>
@@ -33,112 +32,8 @@
         <script src="js/rbush.min.js"></script>
         <script src="js/labelgun.min.js"></script>
         <script src="js/labels.js"></script>
-        <script>(function () { var run = resetLabels, timer; window.resetLabels = function (layers) { clearTimeout(timer); timer = setTimeout(function () { run(layers); }, 150); }; window.resetLabels.isDebounced = true; }());</script>
         <script src="js/leaflet.photon.js"></script>
-        <script src="data/Sungai_2.js"></script>
-        <script src="data/GgKarangBaru_3.js"></script>
-        <script src="data/GangKecil_4.js"></script>
-        <script src="data/GgKecilPertabatan_5.js"></script>
-        <script src="data/Gg3_6.js"></script>
-        <script src="data/GgSidodadi_7.js"></script>
-        <script src="data/JlAraudloh_8.js"></script>
-        <script src="data/GgSukadamai6_9.js"></script>
-        <script src="data/GgDamai_10.js"></script>
-        <script src="data/GgRukun_11.js"></script>
-        <script src="data/GgSidanegara3A_12.js"></script>
-        <script src="data/GgSidanegara3_13.js"></script>
-        <script src="data/GgKongsen3_14.js"></script>
-        <script src="data/GgKongsen2_15.js"></script>
-        <script src="data/GgKongsen1_16.js"></script>
-        <script src="data/GgKongsen_17.js"></script>
-        <script src="data/GgRocket_18.js"></script>
-        <script src="data/GgMelati_19.js"></script>
-        <script src="data/GgCilamandaIV_20.js"></script>
-        <script src="data/GgCilamandaII_21.js"></script>
-        <script src="data/JlSukadamaiTH_22.js"></script>
-        <script src="data/JlPerintisKemerdekaanI_23.js"></script>
-        <script src="data/JlTiparBaruIV_24.js"></script>
-        <script src="data/JlKuburan_25.js"></script>
-        <script src="data/JlPondokIndah_26.js"></script>
-        <script src="data/JlSidodadi_27.js"></script>
-        <script src="data/JlBougenville_28.js"></script>
-        <script src="data/JlCattelyaV_29.js"></script>
-        <script src="data/JlCattelyaIV_30.js"></script>
-        <script src="data/JlCattelyaIII_31.js"></script>
-        <script src="data/JlCattelyaII_32.js"></script>
-        <script src="data/JlCattelyaI_33.js"></script>
-        <script src="data/JlArandaIII_34.js"></script>
-        <script src="data/JlArandaII_35.js"></script>
-        <script src="data/JlArandaI_36.js"></script>
-        <script src="data/JlSodagaran_37.js"></script>
-        <script src="data/JlAsramaPolisi_38.js"></script>
-        <script src="data/JlBuntownResidence_39.js"></script>
-        <script src="data/JlSidanegaraTengah_40.js"></script>
-        <script src="data/JlTiparBaru_41.js"></script>
-        <script src="data/JlSidanegaraIII_42.js"></script>
-        <script src="data/JlSidanegaraII_43.js"></script>
-        <script src="data/JlSidanegaraI_44.js"></script>
-        <script src="data/JlTamanAnggrek_45.js"></script>
-        <script src="data/JlKolonelSugionoIII_46.js"></script>
-        <script src="data/JlKalibenerGg1_47.js"></script>
-        <script src="data/JlSudagaranIII_48.js"></script>
-        <script src="data/JlSudagaran2_49.js"></script>
-        <script src="data/JlSudagaranI_50.js"></script>
-        <script src="data/JlStadion2_51.js"></script>
-        <script src="data/JlStadion1_52.js"></script>
-        <script src="data/JlSukadamai_53.js"></script>
-        <script src="data/JlPertabatan_54.js"></script>
-        <script src="data/JlSudagaran_55.js"></script>
-        <script src="data/JlSudagaran1_56.js"></script>
-        <script src="data/JlPerintis_57.js"></script>
-        <script src="data/JlStadionMini4_58.js"></script>
-        <script src="data/JlStadionMini3_59.js"></script>
-        <script src="data/JlStadionMini2_60.js"></script>
-        <script src="data/JlStadionMini_61.js"></script>
-        <script src="data/JlStadionMini1_62.js"></script>
-        <script src="data/JlKongsen_63.js"></script>
-        <script src="data/JlSitumpur_64.js"></script>
-        <script src="data/JlNasional9_65.js"></script>
-        <script src="data/JlKalibener_66.js"></script>
-        <script src="data/JlKolonelSugiono_67.js"></script>
-        <script src="data/JlPramuka_68.js"></script>
-        <script src="data/JlDIPanjaitan_69.js"></script>
-        <script src="data/JlSParman_70.js"></script>
-        <script src="data/JlPerintisKemerdekaan_71.js"></script>
-        <script src="data/JlJendSudirman_72.js"></script>
-        <script src="data/Sungaigabungan_73.js"></script>
-        <script src="data/SungaiTeluk_74.js"></script>
-        <script src="data/SungaiTanjung_75.js"></script>
-        <script src="data/SungaiPurwokertoKulon_76.js"></script>
-        <script src="data/SungaiBerkoh_77.js"></script>
-        <script src="data/JalanTeluk_78.js"></script>
-        <script src="data/JalanTanjung_79.js"></script>
-        <script src="data/JalanPurwokertoKidul_80.js"></script>
-        <script src="data/JalanKarangpucung_81.js"></script>
-        <script src="data/JalanKarangklesem_82.js"></script>
-        <script src="data/JalanBerkoh_83.js"></script>
-        <script src="data/Bangunanperkelurahan_84.js"></script>
-        <script src="data/TPU_85.js"></script>
-        <script src="data/BadanUsaha_86.js"></script>
-        <script src="data/TempatPenginapan_87.js"></script>
-        <script src="data/JasaUmum_88.js"></script>
-        <script src="data/Perbankan_89.js"></script>
-        <script src="data/Olahraga_90.js"></script>
-        <script src="data/TempatMakan_91.js"></script>
-        <script src="data/Toko_92.js"></script>
-        <script src="data/Hiburan_93.js"></script>
-        <script src="data/Instansi_94.js"></script>
-        <script src="data/Sekolah_95.js"></script>
-        <script src="data/Kesehatan_96.js"></script>
-        <script src="data/TempatIbadah_97.js"></script>
-        <script src="data/Rumah_98.js"></script>
-        <script src="data/Berkoh_99.js"></script>
-        <script src="data/KarangKlesem_100.js"></script>
-        <script src="data/KarangPucung_101.js"></script>
-        <script src="data/PurwokertoKidul_102.js"></script>
-        <script src="data/Tanjung_103.js"></script>
-        <script src="data/Teluk_104.js"></script>
-        <script src="data/PurwokertoKulon_105.js"></script>
+        <script src="data/_bundle.js?v=9f99f195"></script>
         <script>
         var highlightLayer;
         function highlightFeature(e) {
@@ -250,7 +145,7 @@
             maxZoom: 28,
         });
         layer_GoogleSatellite_0;
-        
+        map.addLayer(layer_GoogleSatellite_0);
         map.createPane('pane_GoogleMaps_1');
         map.getPane('pane_GoogleMaps_1').style.zIndex = 401;
         var layer_GoogleMaps_1 = L.tileLayer('https://mt1.google.com/vt/lyrs=m&x={x}&y={y}&z={z}', {
@@ -6536,90 +6431,6 @@
         });
         bounds_group.addLayer(layer_JalanBerkoh_83);
         map.addLayer(layer_JalanBerkoh_83);
-        function pop_Bangunanperkelurahan_84(feature, layer) {
-            layer.on({
-                mouseout: function(e) {
-                    for (var i in e.target._eventParents) {
-                        if (typeof e.target._eventParents[i].resetStyle === 'function') {
-                            e.target._eventParents[i].resetStyle(e.target);
-                        }
-                    }
-                    if (typeof layer.closePopup == 'function') {
-                        layer.closePopup();
-                    } else {
-                        layer.eachLayer(function(feature){
-                            feature.closePopup()
-                        });
-                    }
-                },
-                mouseover: highlightFeature,
-            });
-            var popupContent = '<table>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['fid_gpkg'] !== null ? autolinker.link(String(feature.properties['fid_gpkg']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['id'] !== null ? autolinker.link(String(feature.properties['id']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['subtype'] !== null ? autolinker.link(String(feature.properties['subtype']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['class'] !== null ? autolinker.link(String(feature.properties['class']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['height'] !== null ? autolinker.link(String(feature.properties['height']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['num_floors'] !== null ? autolinker.link(String(feature.properties['num_floors']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['name'] !== null ? autolinker.link(String(feature.properties['name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['source'] !== null ? autolinker.link(String(feature.properties['source']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['min_height'] !== null ? autolinker.link(String(feature.properties['min_height']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['num_floors_underground'] !== null ? autolinker.link(String(feature.properties['num_floors_underground']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['is_underground'] !== null ? autolinker.link(String(feature.properties['is_underground']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['has_parts'] !== null ? autolinker.link(String(feature.properties['has_parts']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['roof_shape'] !== null ? autolinker.link(String(feature.properties['roof_shape']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['roof_material'] !== null ? autolinker.link(String(feature.properties['roof_material']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['facade_material'] !== null ? autolinker.link(String(feature.properties['facade_material']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['level'] !== null ? autolinker.link(String(feature.properties['level']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kel_desa'] !== null ? autolinker.link(String(feature.properties['kel_desa']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kd'] !== null ? autolinker.link(String(feature.properties['kode_kd']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                </table>';
-            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
-			layer.on('popupopen', function(e) {
-				addClassToPopupIfMedia(content, e.popup);
-			});
-			layer.bindPopup(content, { maxHeight: 400 });
-        }
-
         function style_Bangunanperkelurahan_84_0() {
             return {
                 pane: 'pane_Bangunanperkelurahan_84',
@@ -6632,26 +6443,44 @@
                 fill: true,
                 fillOpacity: 1,
                 fillColor: 'rgba(177,112,69,0.6980392156862745)',
+                fillRule: 'nonzero',
                 interactive: false,
             }
         }
         map.createPane('pane_Bangunanperkelurahan_84');
-        map.getPane('pane_Bangunanperkelurahan_84').style.pointerEvents = 'none';
-        var buildingRenderer = L.canvas({ pane: 'pane_Bangunanperkelurahan_84', padding: 0.5 });
         map.getPane('pane_Bangunanperkelurahan_84').style.zIndex = 484;
         map.getPane('pane_Bangunanperkelurahan_84').style['mix-blend-mode'] = 'normal';
-        var layer_Bangunanperkelurahan_84 = new L.geoJson(json_Bangunanperkelurahan_84, {
+        /* optimized-buildings */
+        var layer_Bangunanperkelurahan_84 = new L.geoJson(null, {
             attribution: '<a href="">© Overture Maps Foundation, © OpenStreetMap contributors, Microsoft, Google, Esri; modified by TerraLab</a>',
             interactive: false,
             dataVar: 'json_Bangunanperkelurahan_84',
             layerName: 'layer_Bangunanperkelurahan_84',
             pane: 'pane_Bangunanperkelurahan_84',
-            renderer: buildingRenderer,
+            renderer: L.canvas({pane: 'pane_Bangunanperkelurahan_84'}),
             style: style_Bangunanperkelurahan_84_0,
         });
-        bounds_group.addLayer(layer_Bangunanperkelurahan_84);
-        map.addLayer(layer_Bangunanperkelurahan_84);
-        function pop_TPU_85(feature, layer) {
+        var buildingsState = 0; // 0 = belum, 1 = memuat, 2 = selesai
+        function loadBuildings() {
+            if (buildingsState) return;
+            buildingsState = 1;
+            var s = document.createElement('script');
+            s.src = 'data/Bangunanperkelurahan_84.js';
+            s.onload = function() {
+                layer_Bangunanperkelurahan_84.addData(window.json_Bangunanperkelurahan_84);
+                window.json_Bangunanperkelurahan_84 = null;
+                buildingsState = 2;
+            };
+            s.onerror = function() { buildingsState = 0; };
+            document.head.appendChild(s);
+        }
+        // Dimuat saat layer pertama kali ditampilkan (zoom ke level bangunan) ...
+        layer_Bangunanperkelurahan_84.on('add', loadBuildings);
+        // ... dan diunduh lebih dulu di latar belakang setelah peta tampil.
+        window.addEventListener('load', function() {
+            (window.requestIdleCallback || function(f) { setTimeout(f, 1500); })(loadBuildings, {timeout: 3000});
+        });
+        function pop_TitikPentingKelurahan_85(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -6671,10 +6500,22 @@
             });
             var popupContent = '<table>\
                     <tr>\
-                        <td colspan="2">' + (feature.properties['Nama'] !== null ? autolinker.link(String(feature.properties['Nama']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <td colspan="2">' + (feature.properties['Alamat'] !== null ? autolinker.link(String(feature.properties['Alamat']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['kelurahan'] !== null ? autolinker.link(String(feature.properties['kelurahan']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['kategori'] !== null ? autolinker.link(String(feature.properties['kategori']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['subkategori'] !== null ? autolinker.link(String(feature.properties['subkategori']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['nama'] !== null ? autolinker.link(String(feature.properties['nama']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['alamat'] !== null ? autolinker.link(String(feature.properties['alamat']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                 </table>';
             var content = removeEmptyRowsFromPopupContent(popupContent, feature);
@@ -6684,39 +6525,275 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_TPU_85_0() {
-            return {
-                pane: 'pane_TPU_85',
+        function style_TitikPentingKelurahan_85_0(feature) {
+            switch(String(feature.properties['subkategori'])) {
+                case 'Apotek':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/TPU_85.svg',
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
             }
+                    break;
+                case 'Cafe':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Gym':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Instansi':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Karaoke ':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Klinik':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Lapangan':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Masjid':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Perbankan':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Praktek':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Puskesmas':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Rumah Sakit':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+                radius: 6.0,
+                opacity: 1,
+                color: 'rgba(227,26,28,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 2.0,
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(255,255,255,1.0)',
+                interactive: true,
+            }
+                    break;
+                case 'Sekolah':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Sepak Bola':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Taman':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Tempat Makan':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Tempat Penginapan':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Toko':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'TPU':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Jasa Umum':
+                    return {
+                pane: 'pane_TitikPentingKelurahan_85',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/TitikPentingKelurahan_85.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+            }
         }
-        map.createPane('pane_TPU_85');
-        map.getPane('pane_TPU_85').style.zIndex = 485;
-        map.getPane('pane_TPU_85').style['mix-blend-mode'] = 'normal';
-        var layer_TPU_85 = new L.geoJson(json_TPU_85, {
+        map.createPane('pane_TitikPentingKelurahan_85');
+        map.getPane('pane_TitikPentingKelurahan_85').style.zIndex = 485;
+        map.getPane('pane_TitikPentingKelurahan_85').style['mix-blend-mode'] = 'normal';
+        var layer_TitikPentingKelurahan_85 = new L.geoJson(json_TitikPentingKelurahan_85, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_TPU_85',
-            layerName: 'layer_TPU_85',
-            pane: 'pane_TPU_85',
-            onEachFeature: pop_TPU_85,
+            dataVar: 'json_TitikPentingKelurahan_85',
+            layerName: 'layer_TitikPentingKelurahan_85',
+            pane: 'pane_TitikPentingKelurahan_85',
+            onEachFeature: pop_TitikPentingKelurahan_85,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, style_TPU_85_0(feature));
+                return L.marker(latlng, style_TitikPentingKelurahan_85_0(feature));
             },
         });
-        bounds_group.addLayer(layer_TPU_85);
-        map.addLayer(layer_TPU_85);
-        function pop_BadanUsaha_86(feature, layer) {
+        bounds_group.addLayer(layer_TitikPentingKelurahan_85);
+        map.addLayer(layer_TitikPentingKelurahan_85);
+        function pop_TPU_86(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -6749,39 +6826,39 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_BadanUsaha_86_0() {
+        function style_TPU_86_0() {
             return {
-                pane: 'pane_BadanUsaha_86',
+                pane: 'pane_TPU_86',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/BadanUsaha_86.svg',
+            iconUrl: 'markers/TPU_86.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
             }
         }
-        map.createPane('pane_BadanUsaha_86');
-        map.getPane('pane_BadanUsaha_86').style.zIndex = 486;
-        map.getPane('pane_BadanUsaha_86').style['mix-blend-mode'] = 'normal';
-        var layer_BadanUsaha_86 = new L.geoJson(json_BadanUsaha_86, {
+        map.createPane('pane_TPU_86');
+        map.getPane('pane_TPU_86').style.zIndex = 486;
+        map.getPane('pane_TPU_86').style['mix-blend-mode'] = 'normal';
+        var layer_TPU_86 = new L.geoJson(json_TPU_86, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_BadanUsaha_86',
-            layerName: 'layer_BadanUsaha_86',
-            pane: 'pane_BadanUsaha_86',
-            onEachFeature: pop_BadanUsaha_86,
+            dataVar: 'json_TPU_86',
+            layerName: 'layer_TPU_86',
+            pane: 'pane_TPU_86',
+            onEachFeature: pop_TPU_86,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, style_BadanUsaha_86_0(feature));
+                return L.marker(latlng, style_TPU_86_0(feature));
             },
         });
-        bounds_group.addLayer(layer_BadanUsaha_86);
-        map.addLayer(layer_BadanUsaha_86);
-        function pop_TempatPenginapan_87(feature, layer) {
+        bounds_group.addLayer(layer_TPU_86);
+        map.addLayer(layer_TPU_86);
+        function pop_BadanUsaha_87(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -6814,39 +6891,39 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_TempatPenginapan_87_0() {
+        function style_BadanUsaha_87_0() {
             return {
-                pane: 'pane_TempatPenginapan_87',
+                pane: 'pane_BadanUsaha_87',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/TempatPenginapan_87.svg',
+            iconUrl: 'markers/BadanUsaha_87.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
             }
         }
-        map.createPane('pane_TempatPenginapan_87');
-        map.getPane('pane_TempatPenginapan_87').style.zIndex = 487;
-        map.getPane('pane_TempatPenginapan_87').style['mix-blend-mode'] = 'normal';
-        var layer_TempatPenginapan_87 = new L.geoJson(json_TempatPenginapan_87, {
+        map.createPane('pane_BadanUsaha_87');
+        map.getPane('pane_BadanUsaha_87').style.zIndex = 487;
+        map.getPane('pane_BadanUsaha_87').style['mix-blend-mode'] = 'normal';
+        var layer_BadanUsaha_87 = new L.geoJson(json_BadanUsaha_87, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_TempatPenginapan_87',
-            layerName: 'layer_TempatPenginapan_87',
-            pane: 'pane_TempatPenginapan_87',
-            onEachFeature: pop_TempatPenginapan_87,
+            dataVar: 'json_BadanUsaha_87',
+            layerName: 'layer_BadanUsaha_87',
+            pane: 'pane_BadanUsaha_87',
+            onEachFeature: pop_BadanUsaha_87,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, style_TempatPenginapan_87_0(feature));
+                return L.marker(latlng, style_BadanUsaha_87_0(feature));
             },
         });
-        bounds_group.addLayer(layer_TempatPenginapan_87);
-        map.addLayer(layer_TempatPenginapan_87);
-        function pop_JasaUmum_88(feature, layer) {
+        bounds_group.addLayer(layer_BadanUsaha_87);
+        map.addLayer(layer_BadanUsaha_87);
+        function pop_TempatPenginapan_88(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -6879,39 +6956,39 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_JasaUmum_88_0() {
+        function style_TempatPenginapan_88_0() {
             return {
-                pane: 'pane_JasaUmum_88',
+                pane: 'pane_TempatPenginapan_88',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/JasaUmum_88.svg',
+            iconUrl: 'markers/TempatPenginapan_88.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
             }
         }
-        map.createPane('pane_JasaUmum_88');
-        map.getPane('pane_JasaUmum_88').style.zIndex = 488;
-        map.getPane('pane_JasaUmum_88').style['mix-blend-mode'] = 'normal';
-        var layer_JasaUmum_88 = new L.geoJson(json_JasaUmum_88, {
+        map.createPane('pane_TempatPenginapan_88');
+        map.getPane('pane_TempatPenginapan_88').style.zIndex = 488;
+        map.getPane('pane_TempatPenginapan_88').style['mix-blend-mode'] = 'normal';
+        var layer_TempatPenginapan_88 = new L.geoJson(json_TempatPenginapan_88, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_JasaUmum_88',
-            layerName: 'layer_JasaUmum_88',
-            pane: 'pane_JasaUmum_88',
-            onEachFeature: pop_JasaUmum_88,
+            dataVar: 'json_TempatPenginapan_88',
+            layerName: 'layer_TempatPenginapan_88',
+            pane: 'pane_TempatPenginapan_88',
+            onEachFeature: pop_TempatPenginapan_88,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, style_JasaUmum_88_0(feature));
+                return L.marker(latlng, style_TempatPenginapan_88_0(feature));
             },
         });
-        bounds_group.addLayer(layer_JasaUmum_88);
-        map.addLayer(layer_JasaUmum_88);
-        function pop_Perbankan_89(feature, layer) {
+        bounds_group.addLayer(layer_TempatPenginapan_88);
+        map.addLayer(layer_TempatPenginapan_88);
+        function pop_JasaUmum_89(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -6944,39 +7021,39 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Perbankan_89_0() {
+        function style_JasaUmum_89_0() {
             return {
-                pane: 'pane_Perbankan_89',
+                pane: 'pane_JasaUmum_89',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Perbankan_89.svg',
+            iconUrl: 'markers/JasaUmum_89.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
             }
         }
-        map.createPane('pane_Perbankan_89');
-        map.getPane('pane_Perbankan_89').style.zIndex = 489;
-        map.getPane('pane_Perbankan_89').style['mix-blend-mode'] = 'normal';
-        var layer_Perbankan_89 = new L.geoJson(json_Perbankan_89, {
+        map.createPane('pane_JasaUmum_89');
+        map.getPane('pane_JasaUmum_89').style.zIndex = 489;
+        map.getPane('pane_JasaUmum_89').style['mix-blend-mode'] = 'normal';
+        var layer_JasaUmum_89 = new L.geoJson(json_JasaUmum_89, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Perbankan_89',
-            layerName: 'layer_Perbankan_89',
-            pane: 'pane_Perbankan_89',
-            onEachFeature: pop_Perbankan_89,
+            dataVar: 'json_JasaUmum_89',
+            layerName: 'layer_JasaUmum_89',
+            pane: 'pane_JasaUmum_89',
+            onEachFeature: pop_JasaUmum_89,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, style_Perbankan_89_0(feature));
+                return L.marker(latlng, style_JasaUmum_89_0(feature));
             },
         });
-        bounds_group.addLayer(layer_Perbankan_89);
-        map.addLayer(layer_Perbankan_89);
-        function pop_Olahraga_90(feature, layer) {
+        bounds_group.addLayer(layer_JasaUmum_89);
+        map.addLayer(layer_JasaUmum_89);
+        function pop_Perbankan_90(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -7009,15 +7086,80 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Olahraga_90_0(feature) {
+        function style_Perbankan_90_0() {
+            return {
+                pane: 'pane_Perbankan_90',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/Perbankan_90.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+        }
+        map.createPane('pane_Perbankan_90');
+        map.getPane('pane_Perbankan_90').style.zIndex = 490;
+        map.getPane('pane_Perbankan_90').style['mix-blend-mode'] = 'normal';
+        var layer_Perbankan_90 = new L.geoJson(json_Perbankan_90, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Perbankan_90',
+            layerName: 'layer_Perbankan_90',
+            pane: 'pane_Perbankan_90',
+            onEachFeature: pop_Perbankan_90,
+            pointToLayer: function (feature, latlng) {
+                var context = {
+                    feature: feature,
+                    variables: {}
+                };
+                return L.marker(latlng, style_Perbankan_90_0(feature));
+            },
+        });
+        bounds_group.addLayer(layer_Perbankan_90);
+        map.addLayer(layer_Perbankan_90);
+        function pop_Olahraga_91(feature, layer) {
+            layer.on({
+                mouseout: function(e) {
+                    for (var i in e.target._eventParents) {
+                        if (typeof e.target._eventParents[i].resetStyle === 'function') {
+                            e.target._eventParents[i].resetStyle(e.target);
+                        }
+                    }
+                    if (typeof layer.closePopup == 'function') {
+                        layer.closePopup();
+                    } else {
+                        layer.eachLayer(function(feature){
+                            feature.closePopup()
+                        });
+                    }
+                },
+                mouseover: highlightFeature,
+            });
+            var popupContent = '<table>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Nama'] !== null ? autolinker.link(String(feature.properties['Nama']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                    <tr>\
+                        <td colspan="2">' + (feature.properties['Alamat'] !== null ? autolinker.link(String(feature.properties['Alamat']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                    </tr>\
+                </table>';
+            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_Olahraga_91_0(feature) {
             switch(String(feature.properties['Kategori'])) {
                 case 'Billiard':
                     return {
-                pane: 'pane_Olahraga_90',
+                pane: 'pane_Olahraga_91',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Olahraga_90.svg',
+            iconUrl: 'markers/Olahraga_91.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7025,11 +7167,11 @@
                     break;
                 case 'GYM':
                     return {
-                pane: 'pane_Olahraga_90',
+                pane: 'pane_Olahraga_91',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Olahraga_90.svg',
+            iconUrl: 'markers/Olahraga_91.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7037,11 +7179,11 @@
                     break;
                 case 'Kolam Renang':
                     return {
-                pane: 'pane_Olahraga_90',
+                pane: 'pane_Olahraga_91',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Olahraga_90.svg',
+            iconUrl: 'markers/Olahraga_91.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7049,11 +7191,23 @@
                     break;
                 case 'Taekwondo':
                     return {
-                pane: 'pane_Olahraga_90',
+                pane: 'pane_Olahraga_91',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Olahraga_90.svg',
+            iconUrl: 'markers/Olahraga_91.svg',
+            iconSize: [11.399999999999999, 11.399999999999999]
+        }),
+                interactive: true,
+            }
+                    break;
+                case 'Lapangan':
+                    return {
+                pane: 'pane_Olahraga_91',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/Olahraga_91.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7061,27 +7215,27 @@
                     break;
             }
         }
-        map.createPane('pane_Olahraga_90');
-        map.getPane('pane_Olahraga_90').style.zIndex = 490;
-        map.getPane('pane_Olahraga_90').style['mix-blend-mode'] = 'normal';
-        var layer_Olahraga_90 = new L.geoJson(json_Olahraga_90, {
+        map.createPane('pane_Olahraga_91');
+        map.getPane('pane_Olahraga_91').style.zIndex = 491;
+        map.getPane('pane_Olahraga_91').style['mix-blend-mode'] = 'normal';
+        var layer_Olahraga_91 = new L.geoJson(json_Olahraga_91, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Olahraga_90',
-            layerName: 'layer_Olahraga_90',
-            pane: 'pane_Olahraga_90',
-            onEachFeature: pop_Olahraga_90,
+            dataVar: 'json_Olahraga_91',
+            layerName: 'layer_Olahraga_91',
+            pane: 'pane_Olahraga_91',
+            onEachFeature: pop_Olahraga_91,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, style_Olahraga_90_0(feature));
+                return L.marker(latlng, style_Olahraga_91_0(feature));
             },
         });
-        bounds_group.addLayer(layer_Olahraga_90);
-        map.addLayer(layer_Olahraga_90);
-        function pop_TempatMakan_91(feature, layer) {
+        bounds_group.addLayer(layer_Olahraga_91);
+        map.addLayer(layer_Olahraga_91);
+        function pop_TempatMakan_92(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -7114,39 +7268,39 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_TempatMakan_91_0() {
+        function style_TempatMakan_92_0() {
             return {
-                pane: 'pane_TempatMakan_91',
+                pane: 'pane_TempatMakan_92',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/TempatMakan_91.svg',
+            iconUrl: 'markers/TempatMakan_92.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
             }
         }
-        map.createPane('pane_TempatMakan_91');
-        map.getPane('pane_TempatMakan_91').style.zIndex = 491;
-        map.getPane('pane_TempatMakan_91').style['mix-blend-mode'] = 'normal';
-        var layer_TempatMakan_91 = new L.geoJson(json_TempatMakan_91, {
+        map.createPane('pane_TempatMakan_92');
+        map.getPane('pane_TempatMakan_92').style.zIndex = 492;
+        map.getPane('pane_TempatMakan_92').style['mix-blend-mode'] = 'normal';
+        var layer_TempatMakan_92 = new L.geoJson(json_TempatMakan_92, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_TempatMakan_91',
-            layerName: 'layer_TempatMakan_91',
-            pane: 'pane_TempatMakan_91',
-            onEachFeature: pop_TempatMakan_91,
+            dataVar: 'json_TempatMakan_92',
+            layerName: 'layer_TempatMakan_92',
+            pane: 'pane_TempatMakan_92',
+            onEachFeature: pop_TempatMakan_92,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, style_TempatMakan_91_0(feature));
+                return L.marker(latlng, style_TempatMakan_92_0(feature));
             },
         });
-        bounds_group.addLayer(layer_TempatMakan_91);
-        map.addLayer(layer_TempatMakan_91);
-        function pop_Toko_92(feature, layer) {
+        bounds_group.addLayer(layer_TempatMakan_92);
+        map.addLayer(layer_TempatMakan_92);
+        function pop_Toko_93(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -7179,39 +7333,39 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Toko_92_0() {
+        function style_Toko_93_0() {
             return {
-                pane: 'pane_Toko_92',
+                pane: 'pane_Toko_93',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Toko_92.svg',
+            iconUrl: 'markers/Toko_93.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
             }
         }
-        map.createPane('pane_Toko_92');
-        map.getPane('pane_Toko_92').style.zIndex = 492;
-        map.getPane('pane_Toko_92').style['mix-blend-mode'] = 'normal';
-        var layer_Toko_92 = new L.geoJson(json_Toko_92, {
+        map.createPane('pane_Toko_93');
+        map.getPane('pane_Toko_93').style.zIndex = 493;
+        map.getPane('pane_Toko_93').style['mix-blend-mode'] = 'normal';
+        var layer_Toko_93 = new L.geoJson(json_Toko_93, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Toko_92',
-            layerName: 'layer_Toko_92',
-            pane: 'pane_Toko_92',
-            onEachFeature: pop_Toko_92,
+            dataVar: 'json_Toko_93',
+            layerName: 'layer_Toko_93',
+            pane: 'pane_Toko_93',
+            onEachFeature: pop_Toko_93,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, style_Toko_92_0(feature));
+                return L.marker(latlng, style_Toko_93_0(feature));
             },
         });
-        bounds_group.addLayer(layer_Toko_92);
-        map.addLayer(layer_Toko_92);
-        function pop_Hiburan_93(feature, layer) {
+        bounds_group.addLayer(layer_Toko_93);
+        map.addLayer(layer_Toko_93);
+        function pop_Hiburan_94(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -7247,15 +7401,15 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Hiburan_93_0(feature) {
+        function style_Hiburan_94_0(feature) {
             switch(String(feature.properties['KATEGORI'])) {
                 case 'Bioskop':
                     return {
-                pane: 'pane_Hiburan_93',
+                pane: 'pane_Hiburan_94',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Hiburan_93.svg',
+            iconUrl: 'markers/Hiburan_94.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7263,11 +7417,11 @@
                     break;
                 case 'Cafe':
                     return {
-                pane: 'pane_Hiburan_93',
+                pane: 'pane_Hiburan_94',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Hiburan_93.svg',
+            iconUrl: 'markers/Hiburan_94.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7275,11 +7429,11 @@
                     break;
                 case 'Diskotik':
                     return {
-                pane: 'pane_Hiburan_93',
+                pane: 'pane_Hiburan_94',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Hiburan_93.svg',
+            iconUrl: 'markers/Hiburan_94.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7287,27 +7441,27 @@
                     break;
             }
         }
-        map.createPane('pane_Hiburan_93');
-        map.getPane('pane_Hiburan_93').style.zIndex = 493;
-        map.getPane('pane_Hiburan_93').style['mix-blend-mode'] = 'normal';
-        var layer_Hiburan_93 = new L.geoJson(json_Hiburan_93, {
+        map.createPane('pane_Hiburan_94');
+        map.getPane('pane_Hiburan_94').style.zIndex = 494;
+        map.getPane('pane_Hiburan_94').style['mix-blend-mode'] = 'normal';
+        var layer_Hiburan_94 = new L.geoJson(json_Hiburan_94, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Hiburan_93',
-            layerName: 'layer_Hiburan_93',
-            pane: 'pane_Hiburan_93',
-            onEachFeature: pop_Hiburan_93,
+            dataVar: 'json_Hiburan_94',
+            layerName: 'layer_Hiburan_94',
+            pane: 'pane_Hiburan_94',
+            onEachFeature: pop_Hiburan_94,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, style_Hiburan_93_0(feature));
+                return L.marker(latlng, style_Hiburan_94_0(feature));
             },
         });
-        bounds_group.addLayer(layer_Hiburan_93);
-        map.addLayer(layer_Hiburan_93);
-        function pop_Instansi_94(feature, layer) {
+        bounds_group.addLayer(layer_Hiburan_94);
+        map.addLayer(layer_Hiburan_94);
+        function pop_Instansi_95(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -7340,39 +7494,39 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Instansi_94_0() {
+        function style_Instansi_95_0() {
             return {
-                pane: 'pane_Instansi_94',
+                pane: 'pane_Instansi_95',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Instansi_94.svg',
+            iconUrl: 'markers/Instansi_95.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
             }
         }
-        map.createPane('pane_Instansi_94');
-        map.getPane('pane_Instansi_94').style.zIndex = 494;
-        map.getPane('pane_Instansi_94').style['mix-blend-mode'] = 'normal';
-        var layer_Instansi_94 = new L.geoJson(json_Instansi_94, {
+        map.createPane('pane_Instansi_95');
+        map.getPane('pane_Instansi_95').style.zIndex = 495;
+        map.getPane('pane_Instansi_95').style['mix-blend-mode'] = 'normal';
+        var layer_Instansi_95 = new L.geoJson(json_Instansi_95, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Instansi_94',
-            layerName: 'layer_Instansi_94',
-            pane: 'pane_Instansi_94',
-            onEachFeature: pop_Instansi_94,
+            dataVar: 'json_Instansi_95',
+            layerName: 'layer_Instansi_95',
+            pane: 'pane_Instansi_95',
+            onEachFeature: pop_Instansi_95,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, style_Instansi_94_0(feature));
+                return L.marker(latlng, style_Instansi_95_0(feature));
             },
         });
-        bounds_group.addLayer(layer_Instansi_94);
-        map.addLayer(layer_Instansi_94);
-        function pop_Sekolah_95(feature, layer) {
+        bounds_group.addLayer(layer_Instansi_95);
+        map.addLayer(layer_Instansi_95);
+        function pop_Sekolah_96(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -7405,39 +7559,39 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Sekolah_95_0() {
+        function style_Sekolah_96_0() {
             return {
-                pane: 'pane_Sekolah_95',
+                pane: 'pane_Sekolah_96',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Sekolah_95.svg',
+            iconUrl: 'markers/Sekolah_96.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
             }
         }
-        map.createPane('pane_Sekolah_95');
-        map.getPane('pane_Sekolah_95').style.zIndex = 495;
-        map.getPane('pane_Sekolah_95').style['mix-blend-mode'] = 'normal';
-        var layer_Sekolah_95 = new L.geoJson(json_Sekolah_95, {
+        map.createPane('pane_Sekolah_96');
+        map.getPane('pane_Sekolah_96').style.zIndex = 496;
+        map.getPane('pane_Sekolah_96').style['mix-blend-mode'] = 'normal';
+        var layer_Sekolah_96 = new L.geoJson(json_Sekolah_96, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Sekolah_95',
-            layerName: 'layer_Sekolah_95',
-            pane: 'pane_Sekolah_95',
-            onEachFeature: pop_Sekolah_95,
+            dataVar: 'json_Sekolah_96',
+            layerName: 'layer_Sekolah_96',
+            pane: 'pane_Sekolah_96',
+            onEachFeature: pop_Sekolah_96,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, style_Sekolah_95_0(feature));
+                return L.marker(latlng, style_Sekolah_96_0(feature));
             },
         });
-        bounds_group.addLayer(layer_Sekolah_95);
-        map.addLayer(layer_Sekolah_95);
-        function pop_Kesehatan_96(feature, layer) {
+        bounds_group.addLayer(layer_Sekolah_96);
+        map.addLayer(layer_Sekolah_96);
+        function pop_Kesehatan_97(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -7470,15 +7624,15 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Kesehatan_96_0(feature) {
+        function style_Kesehatan_97_0(feature) {
             switch(String(feature.properties['KATEGORI'])) {
                 case 'Apotek':
                     return {
-                pane: 'pane_Kesehatan_96',
+                pane: 'pane_Kesehatan_97',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Kesehatan_96.svg',
+            iconUrl: 'markers/Kesehatan_97.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7486,11 +7640,11 @@
                     break;
                 case 'Dokter Praktik':
                     return {
-                pane: 'pane_Kesehatan_96',
+                pane: 'pane_Kesehatan_97',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Kesehatan_96.svg',
+            iconUrl: 'markers/Kesehatan_97.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7498,11 +7652,11 @@
                     break;
                 case 'Kesehatan Gigi':
                     return {
-                pane: 'pane_Kesehatan_96',
+                pane: 'pane_Kesehatan_97',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Kesehatan_96.svg',
+            iconUrl: 'markers/Kesehatan_97.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7510,11 +7664,11 @@
                     break;
                 case 'Khitan':
                     return {
-                pane: 'pane_Kesehatan_96',
+                pane: 'pane_Kesehatan_97',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Kesehatan_96.svg',
+            iconUrl: 'markers/Kesehatan_97.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7522,11 +7676,11 @@
                     break;
                 case 'Laboratorium':
                     return {
-                pane: 'pane_Kesehatan_96',
+                pane: 'pane_Kesehatan_97',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Kesehatan_96.svg',
+            iconUrl: 'markers/Kesehatan_97.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7534,7 +7688,7 @@
                     break;
                 case 'Rumah Sakit':
                     return {
-                pane: 'pane_Kesehatan_96',
+                pane: 'pane_Kesehatan_97',
                 radius: 6.0,
                 opacity: 1,
                 color: 'rgba(227,26,28,1.0)',
@@ -7550,11 +7704,11 @@
                     break;
                 case 'Tempat Bersalin':
                     return {
-                pane: 'pane_Kesehatan_96',
+                pane: 'pane_Kesehatan_97',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Kesehatan_96.svg',
+            iconUrl: 'markers/Kesehatan_97.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7562,27 +7716,27 @@
                     break;
             }
         }
-        map.createPane('pane_Kesehatan_96');
-        map.getPane('pane_Kesehatan_96').style.zIndex = 496;
-        map.getPane('pane_Kesehatan_96').style['mix-blend-mode'] = 'normal';
-        var layer_Kesehatan_96 = new L.geoJson(json_Kesehatan_96, {
+        map.createPane('pane_Kesehatan_97');
+        map.getPane('pane_Kesehatan_97').style.zIndex = 497;
+        map.getPane('pane_Kesehatan_97').style['mix-blend-mode'] = 'normal';
+        var layer_Kesehatan_97 = new L.geoJson(json_Kesehatan_97, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Kesehatan_96',
-            layerName: 'layer_Kesehatan_96',
-            pane: 'pane_Kesehatan_96',
-            onEachFeature: pop_Kesehatan_96,
+            dataVar: 'json_Kesehatan_97',
+            layerName: 'layer_Kesehatan_97',
+            pane: 'pane_Kesehatan_97',
+            onEachFeature: pop_Kesehatan_97,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, style_Kesehatan_96_0(feature));
+                return L.marker(latlng, style_Kesehatan_97_0(feature));
             },
         });
-        bounds_group.addLayer(layer_Kesehatan_96);
-        map.addLayer(layer_Kesehatan_96);
-        function pop_TempatIbadah_97(feature, layer) {
+        bounds_group.addLayer(layer_Kesehatan_97);
+        map.addLayer(layer_Kesehatan_97);
+        function pop_TempatIbadah_98(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -7615,15 +7769,15 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_TempatIbadah_97_0(feature) {
+        function style_TempatIbadah_98_0(feature) {
             switch(String(feature.properties['Kategori'])) {
                 case 'Gereja':
                     return {
-                pane: 'pane_TempatIbadah_97',
+                pane: 'pane_TempatIbadah_98',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/TempatIbadah_97.svg',
+            iconUrl: 'markers/TempatIbadah_98.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7631,11 +7785,11 @@
                     break;
                 case 'Masjid':
                     return {
-                pane: 'pane_TempatIbadah_97',
+                pane: 'pane_TempatIbadah_98',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/TempatIbadah_97.svg',
+            iconUrl: 'markers/TempatIbadah_98.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
@@ -7643,27 +7797,27 @@
                     break;
             }
         }
-        map.createPane('pane_TempatIbadah_97');
-        map.getPane('pane_TempatIbadah_97').style.zIndex = 497;
-        map.getPane('pane_TempatIbadah_97').style['mix-blend-mode'] = 'normal';
-        var layer_TempatIbadah_97 = new L.geoJson(json_TempatIbadah_97, {
+        map.createPane('pane_TempatIbadah_98');
+        map.getPane('pane_TempatIbadah_98').style.zIndex = 498;
+        map.getPane('pane_TempatIbadah_98').style['mix-blend-mode'] = 'normal';
+        var layer_TempatIbadah_98 = new L.geoJson(json_TempatIbadah_98, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_TempatIbadah_97',
-            layerName: 'layer_TempatIbadah_97',
-            pane: 'pane_TempatIbadah_97',
-            onEachFeature: pop_TempatIbadah_97,
+            dataVar: 'json_TempatIbadah_98',
+            layerName: 'layer_TempatIbadah_98',
+            pane: 'pane_TempatIbadah_98',
+            onEachFeature: pop_TempatIbadah_98,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, style_TempatIbadah_97_0(feature));
+                return L.marker(latlng, style_TempatIbadah_98_0(feature));
             },
         });
-        bounds_group.addLayer(layer_TempatIbadah_97);
-        map.addLayer(layer_TempatIbadah_97);
-        function pop_Rumah_98(feature, layer) {
+        bounds_group.addLayer(layer_TempatIbadah_98);
+        map.addLayer(layer_TempatIbadah_98);
+        function pop_Rumah_99(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -7693,39 +7847,39 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Rumah_98_0() {
+        function style_Rumah_99_0() {
             return {
-                pane: 'pane_Rumah_98',
+                pane: 'pane_Rumah_99',
         rotationAngle: 0.0,
         rotationOrigin: 'center center',
         icon: L.icon({
-            iconUrl: 'markers/Rumah_98.svg',
+            iconUrl: 'markers/Rumah_99.svg',
             iconSize: [11.399999999999999, 11.399999999999999]
         }),
                 interactive: true,
             }
         }
-        map.createPane('pane_Rumah_98');
-        map.getPane('pane_Rumah_98').style.zIndex = 498;
-        map.getPane('pane_Rumah_98').style['mix-blend-mode'] = 'normal';
-        var layer_Rumah_98 = new L.geoJson(json_Rumah_98, {
+        map.createPane('pane_Rumah_99');
+        map.getPane('pane_Rumah_99').style.zIndex = 499;
+        map.getPane('pane_Rumah_99').style['mix-blend-mode'] = 'normal';
+        var layer_Rumah_99 = new L.geoJson(json_Rumah_99, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Rumah_98',
-            layerName: 'layer_Rumah_98',
-            pane: 'pane_Rumah_98',
-            onEachFeature: pop_Rumah_98,
+            dataVar: 'json_Rumah_99',
+            layerName: 'layer_Rumah_99',
+            pane: 'pane_Rumah_99',
+            onEachFeature: pop_Rumah_99,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.marker(latlng, style_Rumah_98_0(feature));
+                return L.marker(latlng, style_Rumah_99_0(feature));
             },
         });
-        bounds_group.addLayer(layer_Rumah_98);
-        map.addLayer(layer_Rumah_98);
-        function pop_Berkoh_99(feature, layer) {
+        bounds_group.addLayer(layer_Rumah_99);
+        map.addLayer(layer_Rumah_99);
+        function pop_Berkoh_100(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -7746,15 +7900,6 @@
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['ori_name'] !== null ? autolinker.link(String(feature.properties['ori_name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kec'] !== null ? autolinker.link(String(feature.properties['kode_kec']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kk'] !== null ? autolinker.link(String(feature.properties['kode_kk']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_pro'] !== null ? autolinker.link(String(feature.properties['kode_pro']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['kecamata'] !== null ? autolinker.link(String(feature.properties['kecamata']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -7785,9 +7930,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Berkoh_99_0() {
+        function style_Berkoh_100_0() {
             return {
-                pane: 'pane_Berkoh_99',
+                pane: 'pane_Berkoh_100',
                 opacity: 1,
                 color: 'rgba(112,16,107,1.0)',
                 dashArray: '',
@@ -7800,21 +7945,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Berkoh_99');
-        map.getPane('pane_Berkoh_99').style.zIndex = 499;
-        map.getPane('pane_Berkoh_99').style['mix-blend-mode'] = 'normal';
-        var layer_Berkoh_99 = new L.geoJson(json_Berkoh_99, {
+        map.createPane('pane_Berkoh_100');
+        map.getPane('pane_Berkoh_100').style.zIndex = 500;
+        map.getPane('pane_Berkoh_100').style['mix-blend-mode'] = 'normal';
+        var layer_Berkoh_100 = new L.geoJson(json_Berkoh_100, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Berkoh_99',
-            layerName: 'layer_Berkoh_99',
-            pane: 'pane_Berkoh_99',
-            onEachFeature: pop_Berkoh_99,
-            style: style_Berkoh_99_0,
+            dataVar: 'json_Berkoh_100',
+            layerName: 'layer_Berkoh_100',
+            pane: 'pane_Berkoh_100',
+            onEachFeature: pop_Berkoh_100,
+            style: style_Berkoh_100_0,
         });
-        bounds_group.addLayer(layer_Berkoh_99);
-        map.addLayer(layer_Berkoh_99);
-        function pop_KarangKlesem_100(feature, layer) {
+        bounds_group.addLayer(layer_Berkoh_100);
+        map.addLayer(layer_Berkoh_100);
+        function pop_KarangKlesem_101(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -7834,16 +7979,7 @@
             });
             var popupContent = '<table>\
                     <tr>\
-                        <td class="visible-with-data" id="ori_name" colspan="2"><strong>ori_name</strong><br />' + (feature.properties['ori_name'] !== null ? autolinker.link(String(feature.properties['ori_name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kec'] !== null ? autolinker.link(String(feature.properties['kode_kec']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kk'] !== null ? autolinker.link(String(feature.properties['kode_kk']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_pro'] !== null ? autolinker.link(String(feature.properties['kode_pro']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['ori_name'] !== null ? autolinker.link(String(feature.properties['ori_name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['kecamata'] !== null ? autolinker.link(String(feature.properties['kecamata']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -7874,9 +8010,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_KarangKlesem_100_0() {
+        function style_KarangKlesem_101_0() {
             return {
-                pane: 'pane_KarangKlesem_100',
+                pane: 'pane_KarangKlesem_101',
                 opacity: 1,
                 color: 'rgba(112,16,107,1.0)',
                 dashArray: '',
@@ -7889,21 +8025,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_KarangKlesem_100');
-        map.getPane('pane_KarangKlesem_100').style.zIndex = 500;
-        map.getPane('pane_KarangKlesem_100').style['mix-blend-mode'] = 'normal';
-        var layer_KarangKlesem_100 = new L.geoJson(json_KarangKlesem_100, {
+        map.createPane('pane_KarangKlesem_101');
+        map.getPane('pane_KarangKlesem_101').style.zIndex = 501;
+        map.getPane('pane_KarangKlesem_101').style['mix-blend-mode'] = 'normal';
+        var layer_KarangKlesem_101 = new L.geoJson(json_KarangKlesem_101, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_KarangKlesem_100',
-            layerName: 'layer_KarangKlesem_100',
-            pane: 'pane_KarangKlesem_100',
-            onEachFeature: pop_KarangKlesem_100,
-            style: style_KarangKlesem_100_0,
+            dataVar: 'json_KarangKlesem_101',
+            layerName: 'layer_KarangKlesem_101',
+            pane: 'pane_KarangKlesem_101',
+            onEachFeature: pop_KarangKlesem_101,
+            style: style_KarangKlesem_101_0,
         });
-        bounds_group.addLayer(layer_KarangKlesem_100);
-        map.addLayer(layer_KarangKlesem_100);
-        function pop_KarangPucung_101(feature, layer) {
+        bounds_group.addLayer(layer_KarangKlesem_101);
+        map.addLayer(layer_KarangKlesem_101);
+        function pop_KarangPucung_102(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -7924,15 +8060,6 @@
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['ori_name'] !== null ? autolinker.link(String(feature.properties['ori_name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kec'] !== null ? autolinker.link(String(feature.properties['kode_kec']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kk'] !== null ? autolinker.link(String(feature.properties['kode_kk']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_pro'] !== null ? autolinker.link(String(feature.properties['kode_pro']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['kecamata'] !== null ? autolinker.link(String(feature.properties['kecamata']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -7963,9 +8090,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_KarangPucung_101_0() {
+        function style_KarangPucung_102_0() {
             return {
-                pane: 'pane_KarangPucung_101',
+                pane: 'pane_KarangPucung_102',
                 opacity: 1,
                 color: 'rgba(112,16,107,1.0)',
                 dashArray: '',
@@ -7978,21 +8105,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_KarangPucung_101');
-        map.getPane('pane_KarangPucung_101').style.zIndex = 501;
-        map.getPane('pane_KarangPucung_101').style['mix-blend-mode'] = 'normal';
-        var layer_KarangPucung_101 = new L.geoJson(json_KarangPucung_101, {
+        map.createPane('pane_KarangPucung_102');
+        map.getPane('pane_KarangPucung_102').style.zIndex = 502;
+        map.getPane('pane_KarangPucung_102').style['mix-blend-mode'] = 'normal';
+        var layer_KarangPucung_102 = new L.geoJson(json_KarangPucung_102, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_KarangPucung_101',
-            layerName: 'layer_KarangPucung_101',
-            pane: 'pane_KarangPucung_101',
-            onEachFeature: pop_KarangPucung_101,
-            style: style_KarangPucung_101_0,
+            dataVar: 'json_KarangPucung_102',
+            layerName: 'layer_KarangPucung_102',
+            pane: 'pane_KarangPucung_102',
+            onEachFeature: pop_KarangPucung_102,
+            style: style_KarangPucung_102_0,
         });
-        bounds_group.addLayer(layer_KarangPucung_101);
-        map.addLayer(layer_KarangPucung_101);
-        function pop_PurwokertoKidul_102(feature, layer) {
+        bounds_group.addLayer(layer_KarangPucung_102);
+        map.addLayer(layer_KarangPucung_102);
+        function pop_PurwokertoKidul_103(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -8013,15 +8140,6 @@
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['ori_name'] !== null ? autolinker.link(String(feature.properties['ori_name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kec'] !== null ? autolinker.link(String(feature.properties['kode_kec']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kk'] !== null ? autolinker.link(String(feature.properties['kode_kk']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_pro'] !== null ? autolinker.link(String(feature.properties['kode_pro']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['kecamata'] !== null ? autolinker.link(String(feature.properties['kecamata']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -8052,9 +8170,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_PurwokertoKidul_102_0() {
+        function style_PurwokertoKidul_103_0() {
             return {
-                pane: 'pane_PurwokertoKidul_102',
+                pane: 'pane_PurwokertoKidul_103',
                 opacity: 1,
                 color: 'rgba(112,16,107,1.0)',
                 dashArray: '',
@@ -8067,21 +8185,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_PurwokertoKidul_102');
-        map.getPane('pane_PurwokertoKidul_102').style.zIndex = 502;
-        map.getPane('pane_PurwokertoKidul_102').style['mix-blend-mode'] = 'normal';
-        var layer_PurwokertoKidul_102 = new L.geoJson(json_PurwokertoKidul_102, {
+        map.createPane('pane_PurwokertoKidul_103');
+        map.getPane('pane_PurwokertoKidul_103').style.zIndex = 503;
+        map.getPane('pane_PurwokertoKidul_103').style['mix-blend-mode'] = 'normal';
+        var layer_PurwokertoKidul_103 = new L.geoJson(json_PurwokertoKidul_103, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_PurwokertoKidul_102',
-            layerName: 'layer_PurwokertoKidul_102',
-            pane: 'pane_PurwokertoKidul_102',
-            onEachFeature: pop_PurwokertoKidul_102,
-            style: style_PurwokertoKidul_102_0,
+            dataVar: 'json_PurwokertoKidul_103',
+            layerName: 'layer_PurwokertoKidul_103',
+            pane: 'pane_PurwokertoKidul_103',
+            onEachFeature: pop_PurwokertoKidul_103,
+            style: style_PurwokertoKidul_103_0,
         });
-        bounds_group.addLayer(layer_PurwokertoKidul_102);
-        map.addLayer(layer_PurwokertoKidul_102);
-        function pop_Tanjung_103(feature, layer) {
+        bounds_group.addLayer(layer_PurwokertoKidul_103);
+        map.addLayer(layer_PurwokertoKidul_103);
+        function pop_Tanjung_104(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -8104,16 +8222,7 @@
                         <td colspan="2">' + (feature.properties['ori_name'] !== null ? autolinker.link(String(feature.properties['ori_name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kec'] !== null ? autolinker.link(String(feature.properties['kode_kec']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kk'] !== null ? autolinker.link(String(feature.properties['kode_kk']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_pro'] !== null ? autolinker.link(String(feature.properties['kode_pro']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td class="visible-with-data" id="kecamata" colspan="2"><strong>kecamata</strong><br />' + (feature.properties['kecamata'] !== null ? autolinker.link(String(feature.properties['kecamata']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['kecamata'] !== null ? autolinker.link(String(feature.properties['kecamata']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['kab_kota'] !== null ? autolinker.link(String(feature.properties['kab_kota']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -8141,9 +8250,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Tanjung_103_0() {
+        function style_Tanjung_104_0() {
             return {
-                pane: 'pane_Tanjung_103',
+                pane: 'pane_Tanjung_104',
                 opacity: 1,
                 color: 'rgba(112,16,107,1.0)',
                 dashArray: '',
@@ -8156,21 +8265,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Tanjung_103');
-        map.getPane('pane_Tanjung_103').style.zIndex = 503;
-        map.getPane('pane_Tanjung_103').style['mix-blend-mode'] = 'normal';
-        var layer_Tanjung_103 = new L.geoJson(json_Tanjung_103, {
+        map.createPane('pane_Tanjung_104');
+        map.getPane('pane_Tanjung_104').style.zIndex = 504;
+        map.getPane('pane_Tanjung_104').style['mix-blend-mode'] = 'normal';
+        var layer_Tanjung_104 = new L.geoJson(json_Tanjung_104, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Tanjung_103',
-            layerName: 'layer_Tanjung_103',
-            pane: 'pane_Tanjung_103',
-            onEachFeature: pop_Tanjung_103,
-            style: style_Tanjung_103_0,
+            dataVar: 'json_Tanjung_104',
+            layerName: 'layer_Tanjung_104',
+            pane: 'pane_Tanjung_104',
+            onEachFeature: pop_Tanjung_104,
+            style: style_Tanjung_104_0,
         });
-        bounds_group.addLayer(layer_Tanjung_103);
-        map.addLayer(layer_Tanjung_103);
-        function pop_Teluk_104(feature, layer) {
+        bounds_group.addLayer(layer_Tanjung_104);
+        map.addLayer(layer_Tanjung_104);
+        function pop_Teluk_105(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -8191,15 +8300,6 @@
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['ori_name'] !== null ? autolinker.link(String(feature.properties['ori_name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kec'] !== null ? autolinker.link(String(feature.properties['kode_kec']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kk'] !== null ? autolinker.link(String(feature.properties['kode_kk']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_pro'] !== null ? autolinker.link(String(feature.properties['kode_pro']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['kecamata'] !== null ? autolinker.link(String(feature.properties['kecamata']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -8230,9 +8330,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Teluk_104_0() {
+        function style_Teluk_105_0() {
             return {
-                pane: 'pane_Teluk_104',
+                pane: 'pane_Teluk_105',
                 opacity: 1,
                 color: 'rgba(112,16,107,1.0)',
                 dashArray: '',
@@ -8245,21 +8345,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Teluk_104');
-        map.getPane('pane_Teluk_104').style.zIndex = 504;
-        map.getPane('pane_Teluk_104').style['mix-blend-mode'] = 'normal';
-        var layer_Teluk_104 = new L.geoJson(json_Teluk_104, {
+        map.createPane('pane_Teluk_105');
+        map.getPane('pane_Teluk_105').style.zIndex = 505;
+        map.getPane('pane_Teluk_105').style['mix-blend-mode'] = 'normal';
+        var layer_Teluk_105 = new L.geoJson(json_Teluk_105, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Teluk_104',
-            layerName: 'layer_Teluk_104',
-            pane: 'pane_Teluk_104',
-            onEachFeature: pop_Teluk_104,
-            style: style_Teluk_104_0,
+            dataVar: 'json_Teluk_105',
+            layerName: 'layer_Teluk_105',
+            pane: 'pane_Teluk_105',
+            onEachFeature: pop_Teluk_105,
+            style: style_Teluk_105_0,
         });
-        bounds_group.addLayer(layer_Teluk_104);
-        map.addLayer(layer_Teluk_104);
-        function pop_PurwokertoKulon_105(feature, layer) {
+        bounds_group.addLayer(layer_Teluk_105);
+        map.addLayer(layer_Teluk_105);
+        function pop_PurwokertoKulon_106(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -8280,15 +8380,6 @@
             var popupContent = '<table>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['ori_name'] !== null ? autolinker.link(String(feature.properties['ori_name']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kec'] !== null ? autolinker.link(String(feature.properties['kode_kec']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_kk'] !== null ? autolinker.link(String(feature.properties['kode_kk']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['kode_pro'] !== null ? autolinker.link(String(feature.properties['kode_pro']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['kecamata'] !== null ? autolinker.link(String(feature.properties['kecamata']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -8319,9 +8410,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_PurwokertoKulon_105_0() {
+        function style_PurwokertoKulon_106_0() {
             return {
-                pane: 'pane_PurwokertoKulon_105',
+                pane: 'pane_PurwokertoKulon_106',
                 opacity: 1,
                 color: 'rgba(112,16,107,1.0)',
                 dashArray: '',
@@ -8334,20 +8425,20 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_PurwokertoKulon_105');
-        map.getPane('pane_PurwokertoKulon_105').style.zIndex = 505;
-        map.getPane('pane_PurwokertoKulon_105').style['mix-blend-mode'] = 'normal';
-        var layer_PurwokertoKulon_105 = new L.geoJson(json_PurwokertoKulon_105, {
+        map.createPane('pane_PurwokertoKulon_106');
+        map.getPane('pane_PurwokertoKulon_106').style.zIndex = 506;
+        map.getPane('pane_PurwokertoKulon_106').style['mix-blend-mode'] = 'normal';
+        var layer_PurwokertoKulon_106 = new L.geoJson(json_PurwokertoKulon_106, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_PurwokertoKulon_105',
-            layerName: 'layer_PurwokertoKulon_105',
-            pane: 'pane_PurwokertoKulon_105',
-            onEachFeature: pop_PurwokertoKulon_105,
-            style: style_PurwokertoKulon_105_0,
+            dataVar: 'json_PurwokertoKulon_106',
+            layerName: 'layer_PurwokertoKulon_106',
+            pane: 'pane_PurwokertoKulon_106',
+            onEachFeature: pop_PurwokertoKulon_106,
+            style: style_PurwokertoKulon_106_0,
         });
-        bounds_group.addLayer(layer_PurwokertoKulon_105);
-        map.addLayer(layer_PurwokertoKulon_105);
+        bounds_group.addLayer(layer_PurwokertoKulon_106);
+        map.addLayer(layer_PurwokertoKulon_106);
         map.on("zoomend", function(e) {
             if (map.getZoom() <= 19 && map.getZoom() >= 14) {
                 map.addLayer(layer_Sungai_2);
@@ -8764,75 +8855,80 @@
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
                 map.removeLayer(layer_Bangunanperkelurahan_84);
             }
-            if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_TPU_85);
-            } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_TPU_85);
+            if (map.getZoom() <= 19 && map.getZoom() >= 14) {
+                map.addLayer(layer_TitikPentingKelurahan_85);
+            } else if (map.getZoom() > 19 || map.getZoom() < 14) {
+                map.removeLayer(layer_TitikPentingKelurahan_85);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_BadanUsaha_86);
+                map.addLayer(layer_TPU_86);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_BadanUsaha_86);
+                map.removeLayer(layer_TPU_86);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_TempatPenginapan_87);
+                map.addLayer(layer_BadanUsaha_87);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_TempatPenginapan_87);
+                map.removeLayer(layer_BadanUsaha_87);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_JasaUmum_88);
+                map.addLayer(layer_TempatPenginapan_88);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_JasaUmum_88);
+                map.removeLayer(layer_TempatPenginapan_88);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_Perbankan_89);
+                map.addLayer(layer_JasaUmum_89);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_Perbankan_89);
+                map.removeLayer(layer_JasaUmum_89);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_Olahraga_90);
+                map.addLayer(layer_Perbankan_90);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_Olahraga_90);
+                map.removeLayer(layer_Perbankan_90);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_TempatMakan_91);
+                map.addLayer(layer_Olahraga_91);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_TempatMakan_91);
+                map.removeLayer(layer_Olahraga_91);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_Toko_92);
+                map.addLayer(layer_TempatMakan_92);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_Toko_92);
+                map.removeLayer(layer_TempatMakan_92);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_Hiburan_93);
+                map.addLayer(layer_Toko_93);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_Hiburan_93);
+                map.removeLayer(layer_Toko_93);
+            }
+            if (map.getZoom() <= 19 && map.getZoom() >= 15) {
+                map.addLayer(layer_Hiburan_94);
+            } else if (map.getZoom() > 19 || map.getZoom() < 15) {
+                map.removeLayer(layer_Hiburan_94);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 14) {
-                map.addLayer(layer_Instansi_94);
+                map.addLayer(layer_Instansi_95);
             } else if (map.getZoom() > 19 || map.getZoom() < 14) {
-                map.removeLayer(layer_Instansi_94);
+                map.removeLayer(layer_Instansi_95);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 14) {
-                map.addLayer(layer_Sekolah_95);
+                map.addLayer(layer_Sekolah_96);
             } else if (map.getZoom() > 19 || map.getZoom() < 14) {
-                map.removeLayer(layer_Sekolah_95);
+                map.removeLayer(layer_Sekolah_96);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 14) {
-                map.addLayer(layer_Kesehatan_96);
+                map.addLayer(layer_Kesehatan_97);
             } else if (map.getZoom() > 19 || map.getZoom() < 14) {
-                map.removeLayer(layer_Kesehatan_96);
+                map.removeLayer(layer_Kesehatan_97);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 14) {
-                map.addLayer(layer_TempatIbadah_97);
+                map.addLayer(layer_TempatIbadah_98);
             } else if (map.getZoom() > 19 || map.getZoom() < 14) {
-                map.removeLayer(layer_TempatIbadah_97);
+                map.removeLayer(layer_TempatIbadah_98);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 14) {
-                map.addLayer(layer_Rumah_98);
+                map.addLayer(layer_Rumah_99);
             } else if (map.getZoom() > 19 || map.getZoom() < 14) {
-                map.removeLayer(layer_Rumah_98);
+                map.removeLayer(layer_Rumah_99);
             }
         });
             if (map.getZoom() <= 19 && map.getZoom() >= 14) {
@@ -9250,75 +9346,80 @@
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
                 map.removeLayer(layer_Bangunanperkelurahan_84);
             }
-            if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_TPU_85);
-            } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_TPU_85);
+            if (map.getZoom() <= 19 && map.getZoom() >= 14) {
+                map.addLayer(layer_TitikPentingKelurahan_85);
+            } else if (map.getZoom() > 19 || map.getZoom() < 14) {
+                map.removeLayer(layer_TitikPentingKelurahan_85);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_BadanUsaha_86);
+                map.addLayer(layer_TPU_86);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_BadanUsaha_86);
+                map.removeLayer(layer_TPU_86);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_TempatPenginapan_87);
+                map.addLayer(layer_BadanUsaha_87);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_TempatPenginapan_87);
+                map.removeLayer(layer_BadanUsaha_87);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_JasaUmum_88);
+                map.addLayer(layer_TempatPenginapan_88);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_JasaUmum_88);
+                map.removeLayer(layer_TempatPenginapan_88);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_Perbankan_89);
+                map.addLayer(layer_JasaUmum_89);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_Perbankan_89);
+                map.removeLayer(layer_JasaUmum_89);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_Olahraga_90);
+                map.addLayer(layer_Perbankan_90);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_Olahraga_90);
+                map.removeLayer(layer_Perbankan_90);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_TempatMakan_91);
+                map.addLayer(layer_Olahraga_91);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_TempatMakan_91);
+                map.removeLayer(layer_Olahraga_91);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_Toko_92);
+                map.addLayer(layer_TempatMakan_92);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_Toko_92);
+                map.removeLayer(layer_TempatMakan_92);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 15) {
-                map.addLayer(layer_Hiburan_93);
+                map.addLayer(layer_Toko_93);
             } else if (map.getZoom() > 19 || map.getZoom() < 15) {
-                map.removeLayer(layer_Hiburan_93);
+                map.removeLayer(layer_Toko_93);
+            }
+            if (map.getZoom() <= 19 && map.getZoom() >= 15) {
+                map.addLayer(layer_Hiburan_94);
+            } else if (map.getZoom() > 19 || map.getZoom() < 15) {
+                map.removeLayer(layer_Hiburan_94);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 14) {
-                map.addLayer(layer_Instansi_94);
+                map.addLayer(layer_Instansi_95);
             } else if (map.getZoom() > 19 || map.getZoom() < 14) {
-                map.removeLayer(layer_Instansi_94);
+                map.removeLayer(layer_Instansi_95);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 14) {
-                map.addLayer(layer_Sekolah_95);
+                map.addLayer(layer_Sekolah_96);
             } else if (map.getZoom() > 19 || map.getZoom() < 14) {
-                map.removeLayer(layer_Sekolah_95);
+                map.removeLayer(layer_Sekolah_96);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 14) {
-                map.addLayer(layer_Kesehatan_96);
+                map.addLayer(layer_Kesehatan_97);
             } else if (map.getZoom() > 19 || map.getZoom() < 14) {
-                map.removeLayer(layer_Kesehatan_96);
+                map.removeLayer(layer_Kesehatan_97);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 14) {
-                map.addLayer(layer_TempatIbadah_97);
+                map.addLayer(layer_TempatIbadah_98);
             } else if (map.getZoom() > 19 || map.getZoom() < 14) {
-                map.removeLayer(layer_TempatIbadah_97);
+                map.removeLayer(layer_TempatIbadah_98);
             }
             if (map.getZoom() <= 19 && map.getZoom() >= 14) {
-                map.addLayer(layer_Rumah_98);
+                map.addLayer(layer_Rumah_99);
             } else if (map.getZoom() > 19 || map.getZoom() < 14) {
-                map.removeLayer(layer_Rumah_98);
+                map.removeLayer(layer_Rumah_99);
             }
         setBounds();
         var i = 0;
@@ -10245,12 +10346,12 @@
               i++;
         });
         var i = 0;
-        layer_TPU_85.eachLayer(function(layer) {
+        layer_TitikPentingKelurahan_85.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_TPU_85'});
+            layer.bindTooltip((layer.feature.properties['nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_TitikPentingKelurahan_85'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -10258,12 +10359,12 @@
               i++;
         });
         var i = 0;
-        layer_BadanUsaha_86.eachLayer(function(layer) {
+        layer_TPU_86.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_BadanUsaha_86'});
+            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_TPU_86'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -10271,12 +10372,12 @@
               i++;
         });
         var i = 0;
-        layer_TempatPenginapan_87.eachLayer(function(layer) {
+        layer_BadanUsaha_87.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_TempatPenginapan_87'});
+            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_BadanUsaha_87'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -10284,12 +10385,12 @@
               i++;
         });
         var i = 0;
-        layer_JasaUmum_88.eachLayer(function(layer) {
+        layer_TempatPenginapan_88.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_JasaUmum_88'});
+            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_TempatPenginapan_88'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -10297,12 +10398,12 @@
               i++;
         });
         var i = 0;
-        layer_Perbankan_89.eachLayer(function(layer) {
+        layer_JasaUmum_89.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Perbankan_89'});
+            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_JasaUmum_89'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -10310,12 +10411,12 @@
               i++;
         });
         var i = 0;
-        layer_Olahraga_90.eachLayer(function(layer) {
+        layer_Perbankan_90.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Olahraga_90'});
+            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Perbankan_90'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -10323,12 +10424,12 @@
               i++;
         });
         var i = 0;
-        layer_TempatMakan_91.eachLayer(function(layer) {
+        layer_Olahraga_91.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_TempatMakan_91'});
+            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Olahraga_91'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -10336,12 +10437,12 @@
               i++;
         });
         var i = 0;
-        layer_Toko_92.eachLayer(function(layer) {
+        layer_TempatMakan_92.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Toko_92'});
+            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_TempatMakan_92'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -10349,12 +10450,12 @@
               i++;
         });
         var i = 0;
-        layer_Hiburan_93.eachLayer(function(layer) {
+        layer_Toko_93.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Hiburan_93'});
+            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Toko_93'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -10362,12 +10463,12 @@
               i++;
         });
         var i = 0;
-        layer_Instansi_94.eachLayer(function(layer) {
+        layer_Hiburan_94.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Instansi_94'});
+            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Hiburan_94'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -10375,12 +10476,12 @@
               i++;
         });
         var i = 0;
-        layer_Sekolah_95.eachLayer(function(layer) {
+        layer_Instansi_95.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Sekolah_95'});
+            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Instansi_95'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -10388,12 +10489,12 @@
               i++;
         });
         var i = 0;
-        layer_Kesehatan_96.eachLayer(function(layer) {
+        layer_Sekolah_96.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Kesehatan_96'});
+            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Sekolah_96'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -10401,12 +10502,12 @@
               i++;
         });
         var i = 0;
-        layer_TempatIbadah_97.eachLayer(function(layer) {
+        layer_Kesehatan_97.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_TempatIbadah_97'});
+            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Kesehatan_97'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -10414,27 +10515,40 @@
               i++;
         });
         var i = 0;
-        layer_Rumah_98.eachLayer(function(layer) {
+        layer_TempatIbadah_98.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Rumah_98'});
+            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_TempatIbadah_98'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
               addLabel(layer, i);
               i++;
         });
-        resetLabels([layer_Sungai_2,layer_GgKarangBaru_3,layer_GangKecil_4,layer_GgKecilPertabatan_5,layer_Gg3_6,layer_GgSidodadi_7,layer_JlAraudloh_8,layer_GgSukadamai6_9,layer_GgDamai_10,layer_GgRukun_11,layer_GgSidanegara3A_12,layer_GgSidanegara3_13,layer_GgKongsen3_14,layer_GgKongsen2_15,layer_GgKongsen1_16,layer_GgKongsen_17,layer_GgRocket_18,layer_GgMelati_19,layer_GgCilamandaIV_20,layer_GgCilamandaII_21,layer_JlSukadamaiTH_22,layer_JlPerintisKemerdekaanI_23,layer_JlTiparBaruIV_24,layer_JlKuburan_25,layer_JlPondokIndah_26,layer_JlSidodadi_27,layer_JlBougenville_28,layer_JlCattelyaV_29,layer_JlCattelyaIV_30,layer_JlCattelyaIII_31,layer_JlCattelyaII_32,layer_JlCattelyaI_33,layer_JlArandaIII_34,layer_JlArandaII_35,layer_JlArandaI_36,layer_JlSodagaran_37,layer_JlAsramaPolisi_38,layer_JlBuntownResidence_39,layer_JlSidanegaraTengah_40,layer_JlTiparBaru_41,layer_JlSidanegaraIII_42,layer_JlSidanegaraII_43,layer_JlSidanegaraI_44,layer_JlTamanAnggrek_45,layer_JlKolonelSugionoIII_46,layer_JlKalibenerGg1_47,layer_JlSudagaranIII_48,layer_JlSudagaran2_49,layer_JlSudagaranI_50,layer_JlStadion2_51,layer_JlStadion1_52,layer_JlSukadamai_53,layer_JlPertabatan_54,layer_JlSudagaran_55,layer_JlSudagaran1_56,layer_JlPerintis_57,layer_JlStadionMini4_58,layer_JlStadionMini3_59,layer_JlStadionMini2_60,layer_JlStadionMini_61,layer_JlStadionMini1_62,layer_JlKongsen_63,layer_JlSitumpur_64,layer_JlNasional9_65,layer_JlKalibener_66,layer_JlKolonelSugiono_67,layer_JlPramuka_68,layer_JlDIPanjaitan_69,layer_JlSParman_70,layer_JlPerintisKemerdekaan_71,layer_JlJendSudirman_72,layer_TPU_85,layer_BadanUsaha_86,layer_TempatPenginapan_87,layer_JasaUmum_88,layer_Perbankan_89,layer_Olahraga_90,layer_TempatMakan_91,layer_Toko_92,layer_Hiburan_93,layer_Instansi_94,layer_Sekolah_95,layer_Kesehatan_96,layer_TempatIbadah_97,layer_Rumah_98,layer_Berkoh_99,layer_KarangKlesem_100,layer_KarangPucung_101,layer_PurwokertoKidul_102,layer_Tanjung_103,layer_Teluk_104,layer_PurwokertoKulon_105]);
+        var i = 0;
+        layer_Rumah_99.eachLayer(function(layer) {
+            var context = {
+                feature: layer.feature,
+                variables: {}
+            };
+            layer.bindTooltip((layer.feature.properties['Nama'] !== null?String('<div style="color: #8f0000; font-size: 5pt; font-family: \'Sitka\', sans-serif;">' + layer.feature.properties['Nama']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Rumah_99'});
+            labels.push(layer);
+            totalMarkers += 1;
+              layer.added = true;
+              addLabel(layer, i);
+              i++;
+        });
+        resetLabels([layer_Sungai_2,layer_GgKarangBaru_3,layer_GangKecil_4,layer_GgKecilPertabatan_5,layer_Gg3_6,layer_GgSidodadi_7,layer_JlAraudloh_8,layer_GgSukadamai6_9,layer_GgDamai_10,layer_GgRukun_11,layer_GgSidanegara3A_12,layer_GgSidanegara3_13,layer_GgKongsen3_14,layer_GgKongsen2_15,layer_GgKongsen1_16,layer_GgKongsen_17,layer_GgRocket_18,layer_GgMelati_19,layer_GgCilamandaIV_20,layer_GgCilamandaII_21,layer_JlSukadamaiTH_22,layer_JlPerintisKemerdekaanI_23,layer_JlTiparBaruIV_24,layer_JlKuburan_25,layer_JlPondokIndah_26,layer_JlSidodadi_27,layer_JlBougenville_28,layer_JlCattelyaV_29,layer_JlCattelyaIV_30,layer_JlCattelyaIII_31,layer_JlCattelyaII_32,layer_JlCattelyaI_33,layer_JlArandaIII_34,layer_JlArandaII_35,layer_JlArandaI_36,layer_JlSodagaran_37,layer_JlAsramaPolisi_38,layer_JlBuntownResidence_39,layer_JlSidanegaraTengah_40,layer_JlTiparBaru_41,layer_JlSidanegaraIII_42,layer_JlSidanegaraII_43,layer_JlSidanegaraI_44,layer_JlTamanAnggrek_45,layer_JlKolonelSugionoIII_46,layer_JlKalibenerGg1_47,layer_JlSudagaranIII_48,layer_JlSudagaran2_49,layer_JlSudagaranI_50,layer_JlStadion2_51,layer_JlStadion1_52,layer_JlSukadamai_53,layer_JlPertabatan_54,layer_JlSudagaran_55,layer_JlSudagaran1_56,layer_JlPerintis_57,layer_JlStadionMini4_58,layer_JlStadionMini3_59,layer_JlStadionMini2_60,layer_JlStadionMini_61,layer_JlStadionMini1_62,layer_JlKongsen_63,layer_JlSitumpur_64,layer_JlNasional9_65,layer_JlKalibener_66,layer_JlKolonelSugiono_67,layer_JlPramuka_68,layer_JlDIPanjaitan_69,layer_JlSParman_70,layer_JlPerintisKemerdekaan_71,layer_JlJendSudirman_72,layer_TitikPentingKelurahan_85,layer_TPU_86,layer_BadanUsaha_87,layer_TempatPenginapan_88,layer_JasaUmum_89,layer_Perbankan_90,layer_Olahraga_91,layer_TempatMakan_92,layer_Toko_93,layer_Hiburan_94,layer_Instansi_95,layer_Sekolah_96,layer_Kesehatan_97,layer_TempatIbadah_98,layer_Rumah_99,layer_Berkoh_100,layer_KarangKlesem_101,layer_KarangPucung_102,layer_PurwokertoKidul_103,layer_Tanjung_104,layer_Teluk_105,layer_PurwokertoKulon_106]);
         map.on("zoomend", function(){
-            resetLabels([layer_Sungai_2,layer_GgKarangBaru_3,layer_GangKecil_4,layer_GgKecilPertabatan_5,layer_Gg3_6,layer_GgSidodadi_7,layer_JlAraudloh_8,layer_GgSukadamai6_9,layer_GgDamai_10,layer_GgRukun_11,layer_GgSidanegara3A_12,layer_GgSidanegara3_13,layer_GgKongsen3_14,layer_GgKongsen2_15,layer_GgKongsen1_16,layer_GgKongsen_17,layer_GgRocket_18,layer_GgMelati_19,layer_GgCilamandaIV_20,layer_GgCilamandaII_21,layer_JlSukadamaiTH_22,layer_JlPerintisKemerdekaanI_23,layer_JlTiparBaruIV_24,layer_JlKuburan_25,layer_JlPondokIndah_26,layer_JlSidodadi_27,layer_JlBougenville_28,layer_JlCattelyaV_29,layer_JlCattelyaIV_30,layer_JlCattelyaIII_31,layer_JlCattelyaII_32,layer_JlCattelyaI_33,layer_JlArandaIII_34,layer_JlArandaII_35,layer_JlArandaI_36,layer_JlSodagaran_37,layer_JlAsramaPolisi_38,layer_JlBuntownResidence_39,layer_JlSidanegaraTengah_40,layer_JlTiparBaru_41,layer_JlSidanegaraIII_42,layer_JlSidanegaraII_43,layer_JlSidanegaraI_44,layer_JlTamanAnggrek_45,layer_JlKolonelSugionoIII_46,layer_JlKalibenerGg1_47,layer_JlSudagaranIII_48,layer_JlSudagaran2_49,layer_JlSudagaranI_50,layer_JlStadion2_51,layer_JlStadion1_52,layer_JlSukadamai_53,layer_JlPertabatan_54,layer_JlSudagaran_55,layer_JlSudagaran1_56,layer_JlPerintis_57,layer_JlStadionMini4_58,layer_JlStadionMini3_59,layer_JlStadionMini2_60,layer_JlStadionMini_61,layer_JlStadionMini1_62,layer_JlKongsen_63,layer_JlSitumpur_64,layer_JlNasional9_65,layer_JlKalibener_66,layer_JlKolonelSugiono_67,layer_JlPramuka_68,layer_JlDIPanjaitan_69,layer_JlSParman_70,layer_JlPerintisKemerdekaan_71,layer_JlJendSudirman_72,layer_TPU_85,layer_BadanUsaha_86,layer_TempatPenginapan_87,layer_JasaUmum_88,layer_Perbankan_89,layer_Olahraga_90,layer_TempatMakan_91,layer_Toko_92,layer_Hiburan_93,layer_Instansi_94,layer_Sekolah_95,layer_Kesehatan_96,layer_TempatIbadah_97,layer_Rumah_98,layer_Berkoh_99,layer_KarangKlesem_100,layer_KarangPucung_101,layer_PurwokertoKidul_102,layer_Tanjung_103,layer_Teluk_104,layer_PurwokertoKulon_105]);
+            resetLabels([layer_Sungai_2,layer_GgKarangBaru_3,layer_GangKecil_4,layer_GgKecilPertabatan_5,layer_Gg3_6,layer_GgSidodadi_7,layer_JlAraudloh_8,layer_GgSukadamai6_9,layer_GgDamai_10,layer_GgRukun_11,layer_GgSidanegara3A_12,layer_GgSidanegara3_13,layer_GgKongsen3_14,layer_GgKongsen2_15,layer_GgKongsen1_16,layer_GgKongsen_17,layer_GgRocket_18,layer_GgMelati_19,layer_GgCilamandaIV_20,layer_GgCilamandaII_21,layer_JlSukadamaiTH_22,layer_JlPerintisKemerdekaanI_23,layer_JlTiparBaruIV_24,layer_JlKuburan_25,layer_JlPondokIndah_26,layer_JlSidodadi_27,layer_JlBougenville_28,layer_JlCattelyaV_29,layer_JlCattelyaIV_30,layer_JlCattelyaIII_31,layer_JlCattelyaII_32,layer_JlCattelyaI_33,layer_JlArandaIII_34,layer_JlArandaII_35,layer_JlArandaI_36,layer_JlSodagaran_37,layer_JlAsramaPolisi_38,layer_JlBuntownResidence_39,layer_JlSidanegaraTengah_40,layer_JlTiparBaru_41,layer_JlSidanegaraIII_42,layer_JlSidanegaraII_43,layer_JlSidanegaraI_44,layer_JlTamanAnggrek_45,layer_JlKolonelSugionoIII_46,layer_JlKalibenerGg1_47,layer_JlSudagaranIII_48,layer_JlSudagaran2_49,layer_JlSudagaranI_50,layer_JlStadion2_51,layer_JlStadion1_52,layer_JlSukadamai_53,layer_JlPertabatan_54,layer_JlSudagaran_55,layer_JlSudagaran1_56,layer_JlPerintis_57,layer_JlStadionMini4_58,layer_JlStadionMini3_59,layer_JlStadionMini2_60,layer_JlStadionMini_61,layer_JlStadionMini1_62,layer_JlKongsen_63,layer_JlSitumpur_64,layer_JlNasional9_65,layer_JlKalibener_66,layer_JlKolonelSugiono_67,layer_JlPramuka_68,layer_JlDIPanjaitan_69,layer_JlSParman_70,layer_JlPerintisKemerdekaan_71,layer_JlJendSudirman_72,layer_TitikPentingKelurahan_85,layer_TPU_86,layer_BadanUsaha_87,layer_TempatPenginapan_88,layer_JasaUmum_89,layer_Perbankan_90,layer_Olahraga_91,layer_TempatMakan_92,layer_Toko_93,layer_Hiburan_94,layer_Instansi_95,layer_Sekolah_96,layer_Kesehatan_97,layer_TempatIbadah_98,layer_Rumah_99,layer_Berkoh_100,layer_KarangKlesem_101,layer_KarangPucung_102,layer_PurwokertoKidul_103,layer_Tanjung_104,layer_Teluk_105,layer_PurwokertoKulon_106]);
         });
         map.on("layeradd", function(){
-            resetLabels([layer_Sungai_2,layer_GgKarangBaru_3,layer_GangKecil_4,layer_GgKecilPertabatan_5,layer_Gg3_6,layer_GgSidodadi_7,layer_JlAraudloh_8,layer_GgSukadamai6_9,layer_GgDamai_10,layer_GgRukun_11,layer_GgSidanegara3A_12,layer_GgSidanegara3_13,layer_GgKongsen3_14,layer_GgKongsen2_15,layer_GgKongsen1_16,layer_GgKongsen_17,layer_GgRocket_18,layer_GgMelati_19,layer_GgCilamandaIV_20,layer_GgCilamandaII_21,layer_JlSukadamaiTH_22,layer_JlPerintisKemerdekaanI_23,layer_JlTiparBaruIV_24,layer_JlKuburan_25,layer_JlPondokIndah_26,layer_JlSidodadi_27,layer_JlBougenville_28,layer_JlCattelyaV_29,layer_JlCattelyaIV_30,layer_JlCattelyaIII_31,layer_JlCattelyaII_32,layer_JlCattelyaI_33,layer_JlArandaIII_34,layer_JlArandaII_35,layer_JlArandaI_36,layer_JlSodagaran_37,layer_JlAsramaPolisi_38,layer_JlBuntownResidence_39,layer_JlSidanegaraTengah_40,layer_JlTiparBaru_41,layer_JlSidanegaraIII_42,layer_JlSidanegaraII_43,layer_JlSidanegaraI_44,layer_JlTamanAnggrek_45,layer_JlKolonelSugionoIII_46,layer_JlKalibenerGg1_47,layer_JlSudagaranIII_48,layer_JlSudagaran2_49,layer_JlSudagaranI_50,layer_JlStadion2_51,layer_JlStadion1_52,layer_JlSukadamai_53,layer_JlPertabatan_54,layer_JlSudagaran_55,layer_JlSudagaran1_56,layer_JlPerintis_57,layer_JlStadionMini4_58,layer_JlStadionMini3_59,layer_JlStadionMini2_60,layer_JlStadionMini_61,layer_JlStadionMini1_62,layer_JlKongsen_63,layer_JlSitumpur_64,layer_JlNasional9_65,layer_JlKalibener_66,layer_JlKolonelSugiono_67,layer_JlPramuka_68,layer_JlDIPanjaitan_69,layer_JlSParman_70,layer_JlPerintisKemerdekaan_71,layer_JlJendSudirman_72,layer_TPU_85,layer_BadanUsaha_86,layer_TempatPenginapan_87,layer_JasaUmum_88,layer_Perbankan_89,layer_Olahraga_90,layer_TempatMakan_91,layer_Toko_92,layer_Hiburan_93,layer_Instansi_94,layer_Sekolah_95,layer_Kesehatan_96,layer_TempatIbadah_97,layer_Rumah_98,layer_Berkoh_99,layer_KarangKlesem_100,layer_KarangPucung_101,layer_PurwokertoKidul_102,layer_Tanjung_103,layer_Teluk_104,layer_PurwokertoKulon_105]);
+            resetLabels([layer_Sungai_2,layer_GgKarangBaru_3,layer_GangKecil_4,layer_GgKecilPertabatan_5,layer_Gg3_6,layer_GgSidodadi_7,layer_JlAraudloh_8,layer_GgSukadamai6_9,layer_GgDamai_10,layer_GgRukun_11,layer_GgSidanegara3A_12,layer_GgSidanegara3_13,layer_GgKongsen3_14,layer_GgKongsen2_15,layer_GgKongsen1_16,layer_GgKongsen_17,layer_GgRocket_18,layer_GgMelati_19,layer_GgCilamandaIV_20,layer_GgCilamandaII_21,layer_JlSukadamaiTH_22,layer_JlPerintisKemerdekaanI_23,layer_JlTiparBaruIV_24,layer_JlKuburan_25,layer_JlPondokIndah_26,layer_JlSidodadi_27,layer_JlBougenville_28,layer_JlCattelyaV_29,layer_JlCattelyaIV_30,layer_JlCattelyaIII_31,layer_JlCattelyaII_32,layer_JlCattelyaI_33,layer_JlArandaIII_34,layer_JlArandaII_35,layer_JlArandaI_36,layer_JlSodagaran_37,layer_JlAsramaPolisi_38,layer_JlBuntownResidence_39,layer_JlSidanegaraTengah_40,layer_JlTiparBaru_41,layer_JlSidanegaraIII_42,layer_JlSidanegaraII_43,layer_JlSidanegaraI_44,layer_JlTamanAnggrek_45,layer_JlKolonelSugionoIII_46,layer_JlKalibenerGg1_47,layer_JlSudagaranIII_48,layer_JlSudagaran2_49,layer_JlSudagaranI_50,layer_JlStadion2_51,layer_JlStadion1_52,layer_JlSukadamai_53,layer_JlPertabatan_54,layer_JlSudagaran_55,layer_JlSudagaran1_56,layer_JlPerintis_57,layer_JlStadionMini4_58,layer_JlStadionMini3_59,layer_JlStadionMini2_60,layer_JlStadionMini_61,layer_JlStadionMini1_62,layer_JlKongsen_63,layer_JlSitumpur_64,layer_JlNasional9_65,layer_JlKalibener_66,layer_JlKolonelSugiono_67,layer_JlPramuka_68,layer_JlDIPanjaitan_69,layer_JlSParman_70,layer_JlPerintisKemerdekaan_71,layer_JlJendSudirman_72,layer_TitikPentingKelurahan_85,layer_TPU_86,layer_BadanUsaha_87,layer_TempatPenginapan_88,layer_JasaUmum_89,layer_Perbankan_90,layer_Olahraga_91,layer_TempatMakan_92,layer_Toko_93,layer_Hiburan_94,layer_Instansi_95,layer_Sekolah_96,layer_Kesehatan_97,layer_TempatIbadah_98,layer_Rumah_99,layer_Berkoh_100,layer_KarangKlesem_101,layer_KarangPucung_102,layer_PurwokertoKidul_103,layer_Tanjung_104,layer_Teluk_105,layer_PurwokertoKulon_106]);
         });
         map.on("layerremove", function(){
-            resetLabels([layer_Sungai_2,layer_GgKarangBaru_3,layer_GangKecil_4,layer_GgKecilPertabatan_5,layer_Gg3_6,layer_GgSidodadi_7,layer_JlAraudloh_8,layer_GgSukadamai6_9,layer_GgDamai_10,layer_GgRukun_11,layer_GgSidanegara3A_12,layer_GgSidanegara3_13,layer_GgKongsen3_14,layer_GgKongsen2_15,layer_GgKongsen1_16,layer_GgKongsen_17,layer_GgRocket_18,layer_GgMelati_19,layer_GgCilamandaIV_20,layer_GgCilamandaII_21,layer_JlSukadamaiTH_22,layer_JlPerintisKemerdekaanI_23,layer_JlTiparBaruIV_24,layer_JlKuburan_25,layer_JlPondokIndah_26,layer_JlSidodadi_27,layer_JlBougenville_28,layer_JlCattelyaV_29,layer_JlCattelyaIV_30,layer_JlCattelyaIII_31,layer_JlCattelyaII_32,layer_JlCattelyaI_33,layer_JlArandaIII_34,layer_JlArandaII_35,layer_JlArandaI_36,layer_JlSodagaran_37,layer_JlAsramaPolisi_38,layer_JlBuntownResidence_39,layer_JlSidanegaraTengah_40,layer_JlTiparBaru_41,layer_JlSidanegaraIII_42,layer_JlSidanegaraII_43,layer_JlSidanegaraI_44,layer_JlTamanAnggrek_45,layer_JlKolonelSugionoIII_46,layer_JlKalibenerGg1_47,layer_JlSudagaranIII_48,layer_JlSudagaran2_49,layer_JlSudagaranI_50,layer_JlStadion2_51,layer_JlStadion1_52,layer_JlSukadamai_53,layer_JlPertabatan_54,layer_JlSudagaran_55,layer_JlSudagaran1_56,layer_JlPerintis_57,layer_JlStadionMini4_58,layer_JlStadionMini3_59,layer_JlStadionMini2_60,layer_JlStadionMini_61,layer_JlStadionMini1_62,layer_JlKongsen_63,layer_JlSitumpur_64,layer_JlNasional9_65,layer_JlKalibener_66,layer_JlKolonelSugiono_67,layer_JlPramuka_68,layer_JlDIPanjaitan_69,layer_JlSParman_70,layer_JlPerintisKemerdekaan_71,layer_JlJendSudirman_72,layer_TPU_85,layer_BadanUsaha_86,layer_TempatPenginapan_87,layer_JasaUmum_88,layer_Perbankan_89,layer_Olahraga_90,layer_TempatMakan_91,layer_Toko_92,layer_Hiburan_93,layer_Instansi_94,layer_Sekolah_95,layer_Kesehatan_96,layer_TempatIbadah_97,layer_Rumah_98,layer_Berkoh_99,layer_KarangKlesem_100,layer_KarangPucung_101,layer_PurwokertoKidul_102,layer_Tanjung_103,layer_Teluk_104,layer_PurwokertoKulon_105]);
+            resetLabels([layer_Sungai_2,layer_GgKarangBaru_3,layer_GangKecil_4,layer_GgKecilPertabatan_5,layer_Gg3_6,layer_GgSidodadi_7,layer_JlAraudloh_8,layer_GgSukadamai6_9,layer_GgDamai_10,layer_GgRukun_11,layer_GgSidanegara3A_12,layer_GgSidanegara3_13,layer_GgKongsen3_14,layer_GgKongsen2_15,layer_GgKongsen1_16,layer_GgKongsen_17,layer_GgRocket_18,layer_GgMelati_19,layer_GgCilamandaIV_20,layer_GgCilamandaII_21,layer_JlSukadamaiTH_22,layer_JlPerintisKemerdekaanI_23,layer_JlTiparBaruIV_24,layer_JlKuburan_25,layer_JlPondokIndah_26,layer_JlSidodadi_27,layer_JlBougenville_28,layer_JlCattelyaV_29,layer_JlCattelyaIV_30,layer_JlCattelyaIII_31,layer_JlCattelyaII_32,layer_JlCattelyaI_33,layer_JlArandaIII_34,layer_JlArandaII_35,layer_JlArandaI_36,layer_JlSodagaran_37,layer_JlAsramaPolisi_38,layer_JlBuntownResidence_39,layer_JlSidanegaraTengah_40,layer_JlTiparBaru_41,layer_JlSidanegaraIII_42,layer_JlSidanegaraII_43,layer_JlSidanegaraI_44,layer_JlTamanAnggrek_45,layer_JlKolonelSugionoIII_46,layer_JlKalibenerGg1_47,layer_JlSudagaranIII_48,layer_JlSudagaran2_49,layer_JlSudagaranI_50,layer_JlStadion2_51,layer_JlStadion1_52,layer_JlSukadamai_53,layer_JlPertabatan_54,layer_JlSudagaran_55,layer_JlSudagaran1_56,layer_JlPerintis_57,layer_JlStadionMini4_58,layer_JlStadionMini3_59,layer_JlStadionMini2_60,layer_JlStadionMini_61,layer_JlStadionMini1_62,layer_JlKongsen_63,layer_JlSitumpur_64,layer_JlNasional9_65,layer_JlKalibener_66,layer_JlKolonelSugiono_67,layer_JlPramuka_68,layer_JlDIPanjaitan_69,layer_JlSParman_70,layer_JlPerintisKemerdekaan_71,layer_JlJendSudirman_72,layer_TitikPentingKelurahan_85,layer_TPU_86,layer_BadanUsaha_87,layer_TempatPenginapan_88,layer_JasaUmum_89,layer_Perbankan_90,layer_Olahraga_91,layer_TempatMakan_92,layer_Toko_93,layer_Hiburan_94,layer_Instansi_95,layer_Sekolah_96,layer_Kesehatan_97,layer_TempatIbadah_98,layer_Rumah_99,layer_Berkoh_100,layer_KarangKlesem_101,layer_KarangPucung_102,layer_PurwokertoKidul_103,layer_Tanjung_104,layer_Teluk_105,layer_PurwokertoKulon_106]);
         });
         </script>
     </body>
