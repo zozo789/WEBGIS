@@ -22,3 +22,15 @@ Versi statis dari proyek ASP.NET (Visual Studio). Tidak perlu .NET.
 Data (penduduk, luas, visi, misi, fasilitas, dll.) yang dulu ada di `appsettings.json`
 sekarang langsung tertulis di file HTML. Cari teksnya lalu ubah.
 Foto kelurahan: `img/kelurahan/{nama-kelurahan}.jpg`.
+
+## Optimasi peta (wajib setelah ekspor ulang dari QGIS)
+Ekspor ulang qgis2web menimpa `maps/kecamatan/index.html`, `data/` dan `js/labels.js` sehingga peta kembali berat.
+Setelah setiap ekspor jalankan:
+
+    python tools/optimize_map.py
+
+Skrip aman dijalankan berulang. Yang dilakukan: data bangunan dirampingkan (~18 MB menjadi ~1,4 MB) dan dimuat
+di latar belakang; bangunan digambar per-tile kanvas dengan indeks spasial; 100+ file data digabung menjadi
+`data/_bundle.js`; `js/labels.js` dioptimasi (label digabung, ukuran tooltip di-cache); nomor layer pada
+`peta-kelurahan.html` disamakan dengan peta. Jika skrip menolak karena pola qgis2web berubah, pesan galatnya
+menjelaskan bagian mana yang tidak cocok.
