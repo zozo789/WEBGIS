@@ -32,6 +32,22 @@
         item.classList.toggle('is-open', open);
         btn.setAttribute('aria-expanded', String(open));
       });
+
+        // Layar sentuh / HP: ketukan pertama pada "Peta Kelurahan" membuka daftar, ketukan kedua membuka halamannya
+        const item = btn.closest('.has-dropdown');
+        const link = item.querySelector('.nav-split .nav-link');
+        link.addEventListener('click', (e) => {
+          const touch = e.pointerType === 'touch' || matchMedia('(max-width: 860px), (hover: none)').matches;
+          if (!touch || item.classList.contains('is-open')) return;
+          e.preventDefault();
+          item.classList.add('is-open');
+          btn.setAttribute('aria-expanded', 'true');
+        });
+        document.addEventListener('click', (e) => {
+          if (item.contains(e.target)) return;
+          item.classList.remove('is-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
     });
   }
 
