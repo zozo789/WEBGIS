@@ -1,0 +1,1 @@
+var json_SepakBola_87 = {"type":"FeatureCollection","name":"SepakBola_87","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"7","Nama":"Teluk Football Field","Alamat":"Jl. Hos. Notosuwiryo, Kruwet","Kategori":"Sepak Bola"},"geometry":{"type":"Point","coordinates":[109.2502928,-7.444211]}}]}

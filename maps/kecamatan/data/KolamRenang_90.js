@@ -1,0 +1,1 @@
+var json_KolamRenang_90 = {"type":"FeatureCollection","name":"KolamRenang_90","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"5","Nama":"Kolam Renang Bina Taruna","Alamat":"Jl. Stadion I","Kategori":"Kolam Renang"},"geometry":{"type":"Point","coordinates":[109.241633829257651,-7.43265480004482]}}]}

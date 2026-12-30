@@ -1,0 +1,1 @@
+var json_Bioskop_91 = {"type":"FeatureCollection","name":"Bioskop_91","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"2","Nama":"Rajawali Cinema","Alamat":"Jl. S. Parman","KATEGORI":"Bioskop"},"geometry":{"type":"Point","coordinates":[109.244221663332553,-7.432354566028297]}}]}
