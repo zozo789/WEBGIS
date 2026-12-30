@@ -483,3 +483,7 @@ code { font-size: .9em; }
   .home-dark .hero-media::after { display: none; }
   .home-dark .hero-swoosh { display: none; }
 }
+
+/* Khusus layar tegak yang lebar (mode desktop di HP) */
+@media (min-width: 961px) and (max-width: 1100px) and (orientation: portrait) { .people { display: none; } }
+@media (min-width: 961px) and (orientation: portrait) { .home-dark { min-height: min(100svh, 62.5vw); } }
